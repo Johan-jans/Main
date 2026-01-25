@@ -1,0 +1,41 @@
+git --version
+git config --global user.name "Johan Jans"
+git config --global user.email "din.email@example.com"
+git config --global init.defaultBranch main
+git config --list
+git init -b main
+git add README.md
+git commit -m "Initial commit"
+git checkout -b feature1
+git add README.md
+git commit -m "Updated animals and added dog"
+git checkout main
+git add README.md
+git commit -m "Changed moose to mammoth"
+git merge feature1
+git add README.md
+git commit
+git tag extinct
+git reset --hard HEAD~1
+git checkout -b feature2
+git checkout main
+git add README.md
+git commit -m "Capitalized animal names"
+git checkout feature2
+git add fix1.txt
+git commit -m "Add fix1.txt"
+git add fix2.txt
+git commit -m "Add fix2.txt"
+git checkout main
+git cherry-pick a264117
+git checkout -b cleanup_test
+git add README.md
+git commit -m "Add bird"
+git add README.md
+git commit -m "Add fish"
+git add README.md
+git commit -m "Add snake"
+git rebase -i HEAD~3
+git add README.md
+git commit -m "Addid turtle"
+git commit --amend
